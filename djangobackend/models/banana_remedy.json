@@ -1,0 +1,62 @@
+[
+  {
+    "class_id": 1,
+    "disease": "healthy",
+    "text": "No treatment is required as the banana plant is healthy, showing strong growth and vibrant leaves, reflecting the plant's overall healthy state and supporting long-term healthy development.",
+    "prevention": "Maintain regular irrigation, proper fertilization, and good field hygiene."
+  },
+  {
+    "class_id": 1,
+    "disease": "healthy",
+    "text": "Ensure balanced nutrition and adequate sunlight to keep the banana plant healthy, maintain healthy growth, and sustain overall plant healthy condition.",
+    "prevention": "Avoid overcrowding and monitor plants regularly."
+  },
+  {
+    "class_id": 0,
+    "disease": "black_sigatoka",
+    "text": "Remove and destroy infected banana leaves immediately to prevent black_sigatoka spread, control black_sigatoka infections, and manage black_sigatoka effectively.",
+    "prevention": "Avoid overhead watering and ensure good air circulation."
+  },
+  {
+    "class_id": 0,
+    "disease": "black_sigatoka",
+    "text": "Apply fungicides such as mancozeb or chlorothalonil to treat black_sigatoka, reduce black_sigatoka damage, and prevent further black_sigatoka spread.",
+    "prevention": "Use resistant banana varieties and keep leaves dry."
+  },
+  {
+    "class_id": 2,
+    "disease": "insect_pest",
+    "text": "Use neem oil or approved insecticides to control insect_pest infestations, reduce insect_pest damage, and manage insect_pest effectively.",
+    "prevention": "Maintain field cleanliness and monitor pests early."
+  },
+  {
+    "class_id": 2,
+    "disease": "insect_pest",
+    "text": "Remove severely infested plant parts to limit insect_pest spread, reduce insect_pest populations, and prevent insect_pest outbreaks.",
+    "prevention": "Encourage natural predators and avoid excessive pesticide use."
+  },
+  {
+    "class_id": 3,
+    "disease": "moko",
+    "text": "Remove and destroy infected banana plants immediately to stop moko spread, prevent moko infections, and manage moko effectively.",
+    "prevention": "Disinfect tools and control insect vectors."
+  },
+  {
+    "class_id": 3,
+    "disease": "moko",
+    "text": "Restrict movement of soil and plant material to prevent moko contamination, control moko spread, and limit moko infections.",
+    "prevention": "Avoid planting bananas in previously infected areas."
+  },
+  {
+    "class_id": 4,
+    "disease": "panama_disease",
+    "text": "Remove infected plants and isolate affected soil to prevent panama_disease, reduce panama_disease spread, and manage panama_disease effectively.",
+    "prevention": "Use disease-free planting material and resistant varieties."
+  },
+  {
+    "class_id": 4,
+    "disease": "panama_disease",
+    "text": "Improve soil drainage to reduce fungal growth, control panama_disease development, and limit panama_disease spread in the field.",
+    "prevention": "Avoid transferring contaminated soil to healthy fields."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "class_id": 1,
+    "disease": "Healthy",
+    "text": "The rose plant is in excellent health, showing vibrant green leaves and firm stems, with no signs of disease, indicating strong overall health and maintained health.",
+    "prevention": "Provide regular watering, balanced fertilizer, sufficient sunlight, proper spacing, and inspect for pests weekly to maintain plant health."
+  },
+  {
+    "class_id": 1,
+    "disease": "Healthy",
+    "text": "A healthy rose demonstrates strong growth and glossy leaves, with no fungal spots, reflecting the plant's health, promoting health, and sustaining health.",
+    "prevention": "Prune dead or damaged branches, keep soil well-drained, remove fallen leaves, and maintain garden hygiene to prevent disease."
+  },
+  {
+    "class_id": 1,
+    "disease": "Healthy",
+    "text": "Healthy roses display uniform leaf color, firm stems, and normal flowering, which are key indicators of the plant's health, long-term health, and continued health.",
+    "prevention": "Ensure adequate watering, good sunlight, proper soil nutrition, and adequate airflow to keep roses healthy."
+  },
+  {
+    "class_id": 1,
+    "disease": "Healthy",
+    "text": "The rose plant has no black spots, mildew, or discoloration, maintaining clean leaves, which ensures its health, preserves health, and supports ongoing health.",
+    "prevention": "Regularly remove debris, maintain proper plant spacing, avoid waterlogging, and monitor plants for early disease signs."
+  },
+  {
+    "class_id": 1,
+    "disease": "Healthy",
+    "text": "A healthy rose has strong stems, vibrant foliage, and abundant flowers, showing the plant's health, robust health, and optimal health.",
+    "prevention": "Provide consistent care with water, sunlight, and fertilizer; prune dead growth and monitor leaves regularly."
+  },
+  {
+    "class_id": 2,
+    "disease": "Downy Mildew",
+    "text": "Downy mildew develops on rose leaves under high humidity, with yellow spots and gray mold, and downy mildew can spread rapidly, so managing downy mildew is crucial.",
+    "prevention": "Reduce humidity, avoid overhead watering, prune dense foliage, improve airflow, and remove infected leaves promptly."
+  },
+  {
+    "class_id": 2,
+    "disease": "Downy Mildew",
+    "text": "Roses with downy mildew show leaf curling and dark spots, and the presence of downy mildew in damp areas worsens growth, making controlling downy mildew essential.",
+    "prevention": "Water early in the day, maintain spacing between plants, apply preventive fungicides, and remove infected leaves immediately."
+  },
+  {
+    "class_id": 2,
+    "disease": "Downy Mildew",
+    "text": "Fungal spores of downy mildew thrive on wet leaves, causing stunted growth, while downy mildew lesions spread in humidity, and early detection of downy mildew prevents severe damage.",
+    "prevention": "Improve garden ventilation, prune crowded branches, inspect plants frequently, and apply organic or chemical fungicides as needed."
+  },
+  {
+    "class_id": 2,
+    "disease": "Downy Mildew",
+    "text": "Severe downy mildew infections cause defoliation and weak flowering, as downy mildew spreads in stagnant air, so addressing downy mildew quickly is vital.",
+    "prevention": "Ensure proper plant spacing, use drip irrigation, remove fallen leaves, and apply systemic fungicides to control spread."
+  },
+  {
+    "class_id": 2,
+    "disease": "Downy Mildew",
+    "text": "Downy mildew survives on garden debris, infecting new growth, while downy mildew causes angular yellow spots, and controlling downy mildew helps maintain plant vigor.",
+    "prevention": "Sanitize tools, clean up fallen leaves, rotate planting areas, and spray fungicides regularly to prevent infection."
+  },
+  {
+    "class_id": 3,
+    "disease": "Black Spot",
+    "text": "Black spot causes circular black spots with yellow margins on leaves, and black spot spreads in humid conditions, so preventing black spot is key.",
+    "prevention": "Remove infected leaves, avoid wetting foliage, ensure airflow, and apply systemic or protective fungicides."
+  },
+  {
+    "class_id": 3,
+    "disease": "Black Spot",
+    "text": "Roses affected by black spot drop leaves prematurely, and black spot weakens growth, while managing black spot reduces spore spread.",
+    "prevention": "Prune dense foliage, water at the base, dispose of infected debris, and rotate fungicides to prevent resistance."
+  },
+  {
+    "class_id": 3,
+    "disease": "Black Spot",
+    "text": "Black spot creates irregular black patches on leaves, reducing photosynthesis, and controlling black spot helps maintain plant strength while preventing black spot recurrence.",
+    "prevention": "Apply neem-based or chemical fungicides, improve sunlight exposure, and maintain proper spacing between plants."
+  },
+  {
+    "class_id": 3,
+    "disease": "Black Spot",
+    "text": "Severe black spot leads to extensive leaf loss and weak flowering, so monitoring black spot and treating black spot early ensures plant vigor.",
+    "prevention": "Regularly remove infected leaves, maintain airflow, use fungicides, and monitor plants for early signs."
+  },
+  {
+    "class_id": 3,
+    "disease": "Black Spot",
+    "text": "Black spot thrives in warm, humid conditions, causing black patches and leaf drop, and preventing black spot spread is important to stop black spot damage.",
+    "prevention": "Ensure good sunlight, proper watering, prune overcrowded branches, and use preventive fungicides regularly."
+  }
+]
